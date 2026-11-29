@@ -1,11 +1,18 @@
 {
-  "version": "1.24.11",
-  "build": "2026-11-29T01:40",
-  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.11/Centarus-1.24.11.exe",
-  "sha256": "fafde613643f5deebfc84458435e674a3cbea9b8d473165b54ad9f01a6028df3",
-  "size": 49616598,
-  "notes": "Ошибки больше не теряются: сообщения Qt, падения и критические события пишутся в журнал всегда. Опрос состояния обхода ушёл в фон — окно не подвисает (148 мс -> 0.6 мс), страницы открываются в 2–7 раз быстрее.",
+  "version": "1.24.12",
+  "build": "2026-11-29T04:13",
+  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.12/Centarus-1.24.12.exe",
+  "sha256": "e0e14cc4857795aa44a3aa1b2dc0657e653a2a0e8625679bb550ba3731253b1e",
+  "size": 49627844,
+  "notes": "Исправлен сбой кнопки «Открыть файл» и запуска установщика; 21 блокирующий вызов убран из интерфейса; ограничены кэши; добавлен сканер дефектов",
   "history": [
+    {
+      "version": "1.24.11",
+      "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.11/Centarus-1.24.11.exe",
+      "sha256": "d3a3c8eb376fd94f59241e569bbda0e908fcea7a4c90880a8b8c6649a4976e78",
+      "size": 49616058,
+      "notes": "Ошибки всегда пишутся в журнал, сообщения Qt и падения тоже; опрос обхода ушёл в фон (148 мс -> 0.6 мс), страницы в 2-7 раз быстрее"
+    },
     {
       "version": "1.24.10",
       "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.10/Centarus-1.24.10.exe",
@@ -28,5 +35,5 @@
       "notes": "Стекло и матовый чёрный, DoH, универсальный обход и диагностика, CPU 0.16 % в простое, иконки 1.00 на всех DPI"
     }
   ],
-  "source": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.11/Centarus-1.24.11-src.zip"
+  "source": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.12/Centarus-1.24.12-src.zip"
 }
