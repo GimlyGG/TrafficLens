@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Centarus 1.24.13 — обход, который сам себя чинит</title>
+<title>Centarus 1.24.14 — обход, который сам себя чинит</title>
 <meta name="description" content="Centarus — монитор трафика и управления zapret для Windows. Сторож обхода сам замечает, что сайты перестали открываться, и сам чинит обход.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%230A1120' stroke='%2335D6ED' stroke-width='2'/><circle cx='16' cy='16' r='4' fill='%2335D6ED'/></svg>">
 <style>
@@ -178,11 +178,11 @@
     <div class="logo"><i></i></div>
     <div class="brand">Centarus <span>монитор трафика и обхода</span></div>
     <div class="spacer"></div>
-    <div class="chip">версия <b>1.24.13</b> · Windows</div>
+    <div class="chip">версия <b>1.24.14</b> · Windows</div>
   </header>
 
   <section class="hero">
-    <div class="chip">сборка 2026-11-29 04:36 · 47.3 МБ</div>
+    <div class="chip">сборка 2026-11-29 11:47 · 47.3 МБ</div>
     <h1>Обход, который<br><span>сам себя чинит</span></h1>
     <p class="lead">
       Centarus следит за трафиком и за обходом блокировок. Если сайты перестали
@@ -195,7 +195,7 @@
     </div>
     <div class="sha">
       <span>sha256</span>
-      <code id="sha">b6b742000bc3fa7ac430f2c48e2a47c723863d194727b5e599cab58d4083f62c</code>
+      <code id="sha">97d2d557f69267aa0af525331547a972daecb9af785ac603032f2d5583187cab</code>
       <button id="copy" type="button">копировать</button>
     </div>
   </section>
@@ -222,9 +222,9 @@
   </section>
 
   <section class="panel">
-    <h2>Что нового в 1.24.13</h2>
+    <h2>Что нового в 1.24.14</h2>
     <ul class="notes">
-      <li>Утечки памяти закрыты: диалоги, меню трея, панель ⓘ; компактное окно не уезжает за экран; стресс 300 переходов и 20 диалогов</li>
+      <li>Кнопка «Остановить всё»: гасит любой обход, включая запущенный вручную, снимает службу и возвращает прокси, DNS, hosts и маршруты</li>
     </ul>
   </section>
 
@@ -277,7 +277,11 @@
     <h2>История версий</h2>
     <p class="rollback">Лежат последние 3 сборки — можно вернуться на любую. Откат в приложении: Настройки → О приложении → «Откатить».</p>
     <div class="rel">
-      <div class="row"><span class="v">1.24.13</span><span class="d">2026-11-29T04:36</span><span class="tag">текущая</span></div>
+      <div class="row"><span class="v">1.24.14</span><span class="d">2026-11-29T11:47</span><span class="tag">текущая</span></div>
+      <p>Кнопка «Остановить всё»: гасит любой обход, включая запущенный вручную, снимает службу и возвращает прокси, DNS, hosts и маршруты</p>
+    </div>
+    <div class="rel">
+      <div class="row"><span class="v">1.24.13</span><span class="d">2026-11-29T04:36</span><a class="dl" href="Centarus-1.24.13.exe" download>скачать 1.24.13</a></div>
       <p>Утечки памяти закрыты: диалоги, меню трея, панель ⓘ; компактное окно не уезжает за экран; стресс 300 переходов и 20 диалогов</p>
     </div>
     <div class="rel">
@@ -289,7 +293,7 @@
       <p>Ошибки всегда пишутся в журнал, сообщения Qt и падения тоже; опрос обхода ушёл в фон (148 мс -&gt; 0.6 мс), страницы в 2-7 раз быстрее</p>
     </div>
     <div class="rel">
-      <div class="row"><span class="v">1.24.10</span><span class="d">2026-11-28T23:15</span><a class="dl" href="Centarus-1.24.10.exe" download>скачать 1.24.10</a></div>
+      <div class="row"><span class="v">1.24.10</span><span class="d">2026-11-28T23:15</span></div>
       <p>Интерфейс больше не подвисает: опрос состояния не запускает tasklist и PowerShell в потоке окна</p>
     </div>
     <div class="rel">
@@ -308,7 +312,7 @@
   </div>
 
   <footer>
-    <span>Centarus 1.24.13</span>
+    <span>Centarus 1.24.14</span>
     <span class="spacer"></span>
     <span>Windows 10/11 · x64</span>
   </footer>
