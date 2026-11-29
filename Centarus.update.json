@@ -1,10 +1,10 @@
 {
-  "version": "1.24.15",
-  "build": "2026-11-29T16:40",
-  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.15/Centarus-1.24.15.exe",
-  "sha256": "fa1b6a96b6917c0af6eecddd49012f3b471dc4d245aeec692089a161b8da415d",
-  "size": 49641315,
-  "notes": "Одно нажатие, как в VPN: большая кнопка «Подключить» на «Обзоре» сама поднимает обход, проверяет сайты и перебирает способы; время подключения сохраняется",
+  "version": "1.24.16",
+  "build": "2026-11-29T20:12",
+  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.16/Centarus-1.24.16.exe",
+  "sha256": "ef6a68bfe498469744e2d73577afe17c8578d69d3b240f6ddac70ba3c0cfc245",
+  "size": 49674394,
+  "notes": "Обход подтверждается сайтами, даже если процесс не виден; одно нажатие пробует и туннель; мастер первой настройки сам ставит zapret и sing-box",
   "history": [
     {
       "version": "1.24.14",
