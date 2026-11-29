@@ -1,11 +1,18 @@
 {
-  "version": "1.24.12",
-  "build": "2026-11-29T04:13",
-  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.12/Centarus-1.24.12.exe",
-  "sha256": "e0e14cc4857795aa44a3aa1b2dc0657e653a2a0e8625679bb550ba3731253b1e",
-  "size": 49627844,
-  "notes": "Исправлен сбой кнопки «Открыть файл» и запуска установщика; 21 блокирующий вызов убран из интерфейса; ограничены кэши; добавлен сканер дефектов",
+  "version": "1.24.13",
+  "build": "2026-11-29T04:36",
+  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.13/Centarus-1.24.13.exe",
+  "sha256": "b6b742000bc3fa7ac430f2c48e2a47c723863d194727b5e599cab58d4083f62c",
+  "size": 49627560,
+  "notes": "Утечки памяти закрыты: диалоги, меню трея, панель ⓘ; компактное окно не уезжает за экран; стресс 300 переходов и 20 диалогов",
   "history": [
+    {
+      "version": "1.24.12",
+      "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.12/Centarus-1.24.12.exe",
+      "sha256": "e0e14cc4857795aa44a3aa1b2dc0657e653a2a0e8625679bb550ba3731253b1e",
+      "size": 49627844,
+      "notes": "Исправлен сбой кнопки «Открыть файл» и запуска установщика; 21 блокирующий вызов убран из интерфейса; ограничены кэши; добавлен сканер дефектов"
+    },
     {
       "version": "1.24.11",
       "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.11/Centarus-1.24.11.exe",
@@ -35,5 +42,5 @@
       "notes": "Стекло и матовый чёрный, DoH, универсальный обход и диагностика, CPU 0.16 % в простое, иконки 1.00 на всех DPI"
     }
   ],
-  "source": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.12/Centarus-1.24.12-src.zip"
+  "source": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.13/Centarus-1.24.13-src.zip"
 }
