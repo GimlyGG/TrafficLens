@@ -1,10 +1,10 @@
 {
-  "version": "1.24.16",
+  "version": "1.24.5",
   "build": "2026-11-29T20:12",
-  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.16/Centarus-1.24.16.exe",
-  "sha256": "ef6a68bfe498469744e2d73577afe17c8578d69d3b240f6ddac70ba3c0cfc245",
-  "size": 49674394,
-  "notes": "Обход подтверждается сайтами, даже если процесс не виден; одно нажатие пробует и туннель; мастер первой настройки сам ставит zapret и sing-box",
+  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.5/Centarus-1.24.5.exe",
+  "sha256": "",
+  "size": 48591918,
+  "notes": "Откат на 1.24.5. Более новые версии сняты с публикации.",
   "history": [
     {
       "version": "1.24.14",
