@@ -1,10 +1,9 @@
 {
-  "version": "1.24.16",
+  "version": "1.24.9",
   "build": "2026-11-29T20:12",
-  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.16/Centarus-1.24.16.exe",
-  "sha256": "86d26069e72c61c1b8b702c7b6099da165f5ed12c10aae9e2366fa1427f18821",
-  "size": 49673846,
-  "notes": "Обход подтверждается сайтами, даже если процесс не виден; одно нажатие пробует и туннель; мастер первой настройки.",
+  "file": "https://github.com/GimlyGG/TrafficLens/releases/download/v1.24.9/Centarus-1.24.9.exe",
+  "size": 49601306,
+  "notes": "Канал откатан на 1.24.9. Более новые версии сняты с публикации.",
   "history": [
     {
       "version": "1.24.14",
